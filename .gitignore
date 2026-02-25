@@ -1,0 +1,30 @@
+key.env 
+.venv
+.env
+
+
+# Ignore uv lock file
+uv.lock
+
+# Ignore Python virtual environment folders
+venv/
+__pycache__/
+*.pyc
+
+# Ignore Node.js / npm files if applicable
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore editor temp files
+*.swp
+*.swo
+*.sublime-workspace
+*.vscode/
+
+# Ignore logs
+*.log
